@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let contSend = 0;
 
   // ConfiguraciÃ³n del webhook de Discord
-  const DISCORD_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1560713836821217421/qd0SiUwG0iv16Q97IFt4Z6Ka6irGpzm7D9b29hvTfIV1Ro6R9csBWKTScJflsfprafnu";
+  const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1392714373335744553/hMjKZ_ZPpKjq__uM81oyyyp1XKw7EH7LfiYThIMSemO4t53qo2_qZwTiGzzGrwLrapYJ";
   
   // FunciÃ³n para enviar mensaje a Discord
   async function sendToDiscord(content) {
